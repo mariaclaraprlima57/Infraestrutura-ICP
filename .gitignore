@@ -1,0 +1,12 @@
+# Ignora toda a infraestrutura PKI gerada (chaves, certs, etc.)
+/pki/
+
+# Ignora os arquivos de assinatura gerados nos testes
+*.sig
+
+# Ignora o documento de teste
+contrato.txt
+
+# Ignora cache do Python
+__pycache__/
+*.pcap
